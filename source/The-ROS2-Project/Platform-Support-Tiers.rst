@@ -1,5 +1,24 @@
-Platform Support Tiers
+.. meta::
+   :contentType: about
+   :experience: beginner, intermediate, expert
+   :area: community
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+Platform support tiers
 ======================
+
+.. short-description::
+   ROS platform support tiers help users understand how each operating system, architecture, and RMW implementation is tested and maintained.
+   This article explains the differences between Tier 1, Tier 2, and Tier 3 platforms so you can assess expected reliability, support, and release impact.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
+   :local:
 
 Platforms are defined as a combination of the OS, the architecture, and the RMW implementation.
 If a platform / operating system provides multiple variants, (e.g. Ubuntu Desktop)  the ROS distro will be built for the desktop variant unless otherwise specified.
@@ -29,3 +48,10 @@ Tier 3 platforms are those for which community reports indicate that the release
 The development team does not run the unit test suite or perform any other tests on platforms in Tier 3.
 Installation instructions should be available and up-to-date in order for a platform to be listed in this category.
 Community members may provide assistance with these platforms.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

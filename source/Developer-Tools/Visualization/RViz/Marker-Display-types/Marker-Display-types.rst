@@ -2,8 +2,24 @@
 
     Tutorials/Intermediate/RViz/Marker-Display-types/Marker-Display-types
 
-Marker: Display types
-=====================
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: visualization, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+Using Marker Display Types - tutorial
+=====================================
+
+.. short-description::
+   Marker display types let ROS nodes visualize shapes, lines, text, meshes, and point-based geometry in RViz.
+   This article explains the ``visualization_msgs/msg/Marker`` fields and the available marker object types.
+   After you read it, you can choose the right marker type and set its key rendering parameters.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** This tutorial explains the basic Marker types and how to use them.
 
@@ -15,7 +31,6 @@ Marker: Display types
    :depth: 2
    :local:
 
-
 Background
 ----------
 The Markers display allows programmatic addition of various primitive shapes to the 3D view by sending a
@@ -24,7 +39,8 @@ The Markers display allows programmatic addition of various primitive shapes to 
 
 .. image:: images/marker_overview.png
 
-Start with :doc:`Marker: Sending Basic Shapes <../Marker-Sending-Basic-Shapes/Marker-Sending-Basic-Shapes>` for a minimal publisher example that introduces the marker message used throughout this page.
+To see markers in RViz before you write your own publisher, start with :doc:`Learning about data visualization <../Marker-Sending-Basic-Shapes/Marker-Sending-Basic-Shapes>`.
+The following sections describe the marker message, and :doc:`Marker: Points and Lines <../Marker-Points-and-Lines/Marker-Points-and-Lines>` walks through a complete C++ publisher.
 
 The Marker Message
 ------------------
@@ -320,3 +336,10 @@ and the lines will be correct relative to the ``frame id`` specified in the head
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 A single marker is always less expensive to render than many markers.
 For example, a single cube list can handle thousands of cubes, where we will not be able to render thousands of individual cube markers.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

@@ -2,11 +2,27 @@
 
     How-To-Guides/Using-ros1_bridge-Jammy-upstream
 
-Using ``ros1_bridge`` with upstream ROS on Ubuntu 22.04
-=======================================================
+.. meta::
+   :contentType: how-to
+   :experience: beginner, intermediate, expert
+   :area: installation, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
-   :depth: 1
+Using ``ros1_bridge`` with upstream ROS on Ubuntu 22.04 - how-to
+================================================================
+
+.. short-description::
+   Ubuntu 22.04 Jammy Jellyfish does not have an official ROS 1 release, which affects users who need ``ros1_bridge``.
+   This article describes how to bridge ROS releases with upstream ROS 1 packages on Ubuntu 22.04.
+   After you follow these steps, you will be able to build ``ros1_bridge`` using ROS from source.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
    :local:
 
 The release of ROS 2 Humble (and Rolling) on Ubuntu 22.04 Jammy Jellyfish marks the first ROS 2 release on a platform with no official ROS 1 release.
@@ -109,3 +125,10 @@ Build ``ros1_bridge``
     $ colcon build # Build
 
 After building all of ``ros1_bridge``, the remainder of the `ros1_bridge examples <https://github.com/ros2/ros1_bridge#example-1-run-the-bridge-and-the-example-talker-and-listener>`__ should work with your new installation
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

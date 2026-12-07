@@ -1,10 +1,26 @@
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Tf2/Writing-A-Tf2-Broadcaster-Cpp
     Tutorials/Intermediate/Tf2/Writing-A-Tf2-Broadcaster-Cpp
 
-Writing a broadcaster (C++)
-===========================
+Writing a broadcaster (C++) — tutorial
+======================================
+
+.. short-description::
+   tf2 lets you track the position and orientation of robot frames over time.
+   This tutorial describes how to write a C++ broadcaster node and launch file for a turtlesim demo.
+   After following these steps, you can broadcast a turtle pose to tf2 and inspect the transform.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Learn how to broadcast the state of a robot to tf2.
 
@@ -80,7 +96,7 @@ Open the file using your preferred text editor.
     #include "geometry_msgs/msg/transform_stamped.hpp"
     #include "rclcpp/rclcpp.hpp"
     #include "tf2/LinearMath/Quaternion.hpp"
-    #include "tf2_ros/transform_broadcaster.h"
+    #include "tf2_ros/transform_broadcaster.hpp"
     #include "turtlesim_msgs/msg/pose.hpp"
 
     class FramePublisher : public rclcpp::Node
@@ -148,6 +164,8 @@ Open the file using your preferred text editor.
       rclcpp::shutdown();
       return 0;
     }
+
+.. include:: ../../../../_internal/Rclcpp-Convenience-Header-Note.rst
 
 1.1 Examine the code
 ~~~~~~~~~~~~~~~~~~~~
@@ -492,3 +510,10 @@ Summary
 
 In this tutorial you learned how to broadcast the pose of the robot (position and orientation of the turtle) to tf2 and how to use the ``tf2_echo`` tool.
 To actually use the transforms broadcasted to tf2, you should move on to the next tutorial about creating a :doc:`tf2 listener <Writing-A-Tf2-Listener-Cpp>`.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

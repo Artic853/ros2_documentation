@@ -1,10 +1,29 @@
+.. meta::
+   :contentType: about
+   :experience: beginner, intermediate, expert
+   :area: framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Related-Projects
 
 
-Related Projects
+Related projects
 ================
+
+.. short-description::
+   Beyond the core stack, many community and company projects extend ROS for simulation, navigation, manipulation, and more.
+   This article surveys major related projects and points to further discovery resources such as the ROS Index.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
+   :local:
 
 Gazebo
 ------
@@ -45,7 +64,7 @@ Company-driven Projects
 -----------------------
 
 .. toctree::
-   :maxdepth: 1
+   :hidden:
 
    Related-Projects/Intel-ROS2-Projects
    Related-Projects/Nvidia-ROS2-Projects

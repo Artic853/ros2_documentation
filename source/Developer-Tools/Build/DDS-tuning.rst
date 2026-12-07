@@ -4,8 +4,28 @@
   Troubleshooting/DDS-tuning
   How-To-Guides/DDS-tuning
 
-DDS tuning information
-======================
+.. meta::
+   :contentType: how-to
+   :experience: intermediate
+   :area: builds, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+Addressing common DDS tuning issues - how-to
+============================================
+
+.. short-description::
+   Data Distribution Service (DDS) tuning can improve communication reliability and performance in systems that send large messages or use lossy networks.
+   This article describes Linux kernel, QoS, and vendor-specific parameters for common DDS issues.
+   After you read it, you can choose starting values for tuning Fast RTPS, Cyclone DDS, and RTI Connext.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
+   :local:
 
 This page provides some guidance on parameter tunings that were found to address issues faced while using various DDS implementations on Linux in real-world situations.
 It is possible that the issues we identified on Linux or while using one vendor may occur for other platforms and vendors not documented here.
@@ -172,3 +192,10 @@ It has slow, medium and fast flow controllers (seen in the Connext QoS profile l
 The medium flow controller produced the best results for our case.
 However, the controllers will still need to be tuned for the particular machine/network/environment they are operating in.
 The Connext flow controllers can be used to tune bandwidth and its aggressiveness for sending out data, though once the bandwidth of a particular setup is passed, performance will start to drop.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

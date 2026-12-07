@@ -1,5 +1,21 @@
-Using ``rosidl::Buffer`` backends
-=================================
+.. meta::
+   :contentType: how-to
+   :experience: expert
+   :area: interfaces
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+Using ``rosidl::Buffer`` backends - how-to
+==========================================
+
+.. short-description::
+   Buffer backends let generated messages use storage other than ordinary CPU memory while preserving familiar message APIs.
+   This how-to explains default behavior, backend discovery, subscription configuration, and compatibility checks.
+   After following it, you will be able to opt subscribers into supported backends and diagnose fallback behavior.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 .. contents:: Contents
    :depth: 2
@@ -275,7 +291,7 @@ then convert the received tensor message:
 
     subscription_ = this->create_subscription<tensor_msgs::msg::ExperimentalTensor>(
       "image", 10,
-      [](const tensor_msgs::msg::ExperimentalTensor::SharedPtr msg) {
+      [](const tensor_msgs::msg::ExperimentalTensor::ConstSharedPtr msg) {
         auto guard = torch_conversions::set_stream();
         at::Tensor frame =
           torch_conversions::from_input_tensor_msg(*msg, /*clone=*/false);
@@ -385,3 +401,10 @@ Interaction with other transport features
 * :doc:`Intra-process communication <../../../nodes/Working-with-nodes/intra-process/Intra-Process-Communication>`
   is orthogonal: a backend may implement its own intra-process fast path
   (the CUDA backend does), but the decision is up to the backend.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

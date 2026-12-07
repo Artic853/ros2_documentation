@@ -3,16 +3,27 @@
     Tutorials/Parameters/Understanding-ROS2-Parameters
     Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Parameters/Understanding-ROS2-Parameters
 
+
+.. meta::
+   :contentType: tutorial
+   :experience: beginner
+   :area: interfaces, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. _ROS2Params:
 
 Learning about parameters - tutorial
 =====================================
 
-Parameters are configuration values stored by each node in the ROS graph.
-This article walks you through using the ``ros2 param`` command-line tools to inspect, change, save, and reload parameters.
-A hands-on exercise with Turtlesim shows how parameters control node behaviour at runtime.
+.. short-description::
+   Parameters are configuration values that let nodes change behavior without changing code.
+   In this article, you will use Turtlesim and command-line tools to inspect, set, save, and reload ROS parameters.
+   After you follow these steps, you will be able to configure node behavior at runtime and from a YAML file.
 
-**Area: Framework | Content-type: tutorial | Experience: beginner**
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 .. contents:: Contents
    :depth: 2
@@ -270,11 +281,13 @@ The Turtlesim window should appear as usual, but with the purple background you 
 Related content
 ---------------
 
-More articles:
+Related articles:
 
 * :doc:`Learning about nodes <../../../nodes/Working-with-nodes/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes>`
 * :doc:`Learning about services <../../../interfaces/services/Working-with-services/Understanding-ROS2-Services/Understanding-ROS2-Services>`
 * :doc:`About parameters <../../../About-Parameters>`
+
+.. ros-related-articles::
 
 FAQs
 ----

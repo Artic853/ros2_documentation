@@ -1,3 +1,10 @@
+.. meta::
+   :contentType: tutorial
+   :experience: beginner
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Custom-ROS2-Interfaces
@@ -5,8 +12,17 @@
 
 .. _CustomInterfaces:
 
-Creating custom msg and srv files
-=================================
+Creating custom msg and srv files — tutorial
+============================================
+
+.. short-description::
+   Custom interfaces let your nodes exchange application-specific data when standard interfaces are not enough.
+   This article describes how to create ``.msg`` and ``.srv`` files in a dedicated package.
+   After following these steps, you will be able to build, inspect, and use custom interfaces from C++ and Python nodes.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Define custom interface files (``.msg`` and ``.srv``) and use them with Python and C++ nodes.
 
@@ -273,6 +289,8 @@ Since you'll be changing the standard string msg to a numerical one, the output 
         rclcpp::shutdown();
         return 0;
       }
+
+    .. include:: ../../../_internal/Rclcpp-Convenience-Header-Note.rst
 
   .. group-tab:: Python
 
@@ -792,9 +810,16 @@ Summary
 In this tutorial, you learned how to create custom interfaces in their own package and how to utilize those interfaces in other packages.
 
 This tutorial only scratches the surface about defining custom interfaces.
-You can learn more about it in :doc:`About ROS 2 interfaces <../../interfaces/About-Interfaces>`.
+You can learn more about it in :doc:`About ROS 2 interfaces <../../interfaces/Working-with-interfaces/Interface-specifications>`.
 
 Next steps
 ----------
 
-The :doc:`next tutorial <Single-Package-Define-And-Use-Interface>` covers more ways to use interfaces in ROS 2.
+:doc:`../../interfaces/Working-with-interfaces/Single-Package-Define-And-Use-Interface` covers more ways to use interfaces in ROS 2.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

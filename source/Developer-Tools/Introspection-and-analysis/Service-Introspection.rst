@@ -3,8 +3,25 @@
     Tutorials/Service-Introspection
     Tutorials/Demos/Service-Introspection
 
-Configure service introspection
-===============================
+.. meta::
+   :contentType: tutorial
+   :experience: expert
+   :area: introspection
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+Configuring service introspection - tutorial
+============================================
+
+.. short-description::
+   Service introspection lets you observe ROS service requests, responses, and event metadata that are otherwise hidden from topic inspection.
+   This article shows how to configure service introspection for a C++ service server and client.
+   After you follow these steps, you can monitor service communication with ``ros2 service echo``.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
 
 **Goal:** Configure service introspection for a service client and a server.
 
@@ -12,8 +29,8 @@ Configure service introspection
 
 **Time:** 15 minutes
 
-.. contents:: Table of Contents
-   :depth: 1
+.. contents:: Contents
+   :depth: 2
    :local:
 
 Overview
@@ -31,7 +48,7 @@ In this demo, we'll be highlighting how to configure service introspection state
 Installing the demo
 -------------------
 
-See the :doc:`installation instructions <../../Get-Started/Installation>` for details on installing ROS 2.
+See the :doc:`installation instructions <../../../../Get-Started/Installation>` for details on installing ROS 2.
 
 If you've installed ROS 2 binary packages, ensure that you have ``ros-{DISTRO}-demo-nodes-cpp`` installed.
 If you downloaded the archive or built ROS 2 from source, it will already be part of the installation.
@@ -376,6 +393,11 @@ On the other hand, the ``event_type: REQUEST_RECEIVED`` and ``event_type: RESPON
 Related content
 ---------------
 
-- `service introspection client example (rclcpp) <https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_cpp/src/services/introspection_client.cpp>`__ and `service introspection service example (rclcpp) <https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_cpp/src/services/introspection_service.cpp>`__.
-- `service introspection client and service example (rclpy) <https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_py/demo_nodes_py/services/introspection.py>`__.
-- `Service Introspection REP-2012 <https://github.com/ros-infrastructure/rep/pull/360>`__.
+Related articles:
+
+* `service introspection client example (rclcpp) <https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_cpp/src/services/introspection_client.cpp>`__
+* `service introspection service example (rclcpp) <https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_cpp/src/services/introspection_service.cpp>`__
+* `service introspection client and service example (rclpy) <https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/demo_nodes_py/demo_nodes_py/services/introspection.py>`__
+* `Service Introspection REP-2012 <https://github.com/ros-infrastructure/rep/pull/360>`__
+
+.. ros-related-articles::

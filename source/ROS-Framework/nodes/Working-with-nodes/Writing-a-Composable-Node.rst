@@ -2,10 +2,26 @@
 
     Tutorials/Intermediate/Writing-a-Composable-Node
 
-Writing a Composable Node (C++)
-===============================
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: nodes, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
+Writing a Composable Node (C++) — tutorial
+==========================================
+
+.. short-description::
+   Composable nodes let you run multiple ROS nodes in a single process for more efficient communication.
+   This tutorial explains how to convert a regular ``rclcpp::Node`` executable into a component.
+   After completing it, you will be able to update the node code, build configuration, and launch file needed to run the node in a component container.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -173,3 +189,10 @@ you can replace it with
 .. caution::
 
     If you need multi-threading, simply add the ``--executor-type multi-threaded`` argument to your container node.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

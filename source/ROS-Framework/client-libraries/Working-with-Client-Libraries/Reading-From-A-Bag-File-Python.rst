@@ -1,9 +1,25 @@
+.. meta::
+   :contentType: tutorial
+   :experience: expert
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Advanced/Reading-From-A-Bag-File-Python
 
-Reading from a bag file (Python)
-================================
+Reading from a bag file (Python) — tutorial
+===========================================
+
+.. short-description::
+   Recording data from inside your own Python code gives you more control than using the command line alone.
+   This article shows how to use the ``rosbag2_py`` API to write received and generated data to bags.
+   After following this tutorial, you can record topic data, synthetic data, and timestamped samples from Python.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Read data from a bag file to your own Python node.
 
@@ -102,7 +118,7 @@ Inside the ``ros2_ws/src/bag_reader_node_py/bag_reader_node_py`` directory, crea
 
         def timer_callback(self):
             while self.reader.has_next():
-                msg = self.reader.read_next()
+                msg = self.reader.read_next_ext()
                 if msg[0] != 'chatter':
                     continue
                 self.publisher.publish(msg[1])
@@ -161,7 +177,7 @@ The timer callback publishes all messages from the bag file only to the ``chatte
 
    def timer_callback(self):
        while self.reader.has_next():
-           msg = self.reader.read_next()
+           msg = self.reader.read_next_ext()
            if msg[0] != 'chatter':
                continue
            self.publisher.publish(msg[1])
@@ -262,3 +278,10 @@ Summary
 You created a Python node that reads data from a bag.
 You tested reading a bag using the node, and publishing the data by playing back the bag.
 This approach can be used to read and publish the data with additional data from the bag file, for example modifying the original data stored in the bag file.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

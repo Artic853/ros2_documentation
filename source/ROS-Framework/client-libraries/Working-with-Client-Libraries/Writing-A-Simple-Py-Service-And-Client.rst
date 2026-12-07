@@ -1,3 +1,10 @@
+.. meta::
+   :contentType: tutorial
+   :experience: beginner
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Writing-A-Simple-Py-Service-And-Client
@@ -5,8 +12,17 @@
 
 .. _PySrvCli:
 
-Writing a simple service and client (Python)
-============================================
+Writing a simple service and client (Python) — tutorial
+=======================================================
+
+.. short-description::
+   Services let ROS nodes request data and receive responses from other nodes.
+   This article describes how to create a Python package containing a simple service node and client node.
+   After completing it, you will be able to build, run, and inspect a service/client system.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Create and run service and client nodes using Python.
 
@@ -388,8 +404,11 @@ Next, you'll learn how to :doc:`create custom interfaces <Custom-ROS2-Interfaces
 Related content
 ---------------
 
-* There are several ways you could write a service and client in Python; check out the ``minimal_client`` and ``minimal_service`` packages in the `ros2/examples <https://github.com/ros2/examples/tree/{REPOS_FILE_BRANCH}/rclpy/services>`_ repo.
+Related articles:
 
+* There are several ways you could write a service and client in Python; check out the ``minimal_client`` and ``minimal_service`` packages in the `ros2/examples <https://github.com/ros2/examples/tree/{REPOS_FILE_BRANCH}/rclpy/services>`_ repo.
 * In this tutorial, you used the ``call_async()`` API in your client node to call the service.
   There is another service call API available for Python called synchronous calls.
   We do not recommend using synchronous calls, but if you'd like to learn more about them, read the guide to :doc:`Synchronous vs. asynchronous clients <../../interfaces/services/Working-with-services/Sync-Vs-Async>`.
+
+.. ros-related-articles::

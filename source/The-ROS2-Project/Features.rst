@@ -2,10 +2,29 @@
 
   Features
 
+.. meta::
+   :contentType: reference
+   :experience: beginner, intermediate, expert
+   :area: community
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. _Features:
 
-Features Status
+Features status
 ===============
+
+.. short-description::
+   ROS features define the core capabilities, tools, and platform support available in the current release.
+   This article lists supported functionality with links to related concepts, tutorials, demos, and implementation notes so you can understand what ROS provides today.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
+   :local:
 
 The features listed below are available in the current ROS 2 release.
 Unless otherwise specified, the features are available for all supported platforms (Ubuntu 24.04 (Noble), Windows 10), DDS implementations (eProsima Fast DDS, RTI Connext DDS, and Eclipse Cyclone DDS) and programming language client libraries (C++ and Python).
@@ -20,8 +39,8 @@ For planned future development, see the :doc:`Roadmap <Roadmap>`.
    * - Discovery, transport and serialization over DDS
      - `Article <https://design.ros2.org/articles/ros_on_dds.html>`__
      -
-   * - Support for :doc:`multiple DDS implementations <../ROS-Framework/client-libraries/About-Different-Middleware-Vendors>`, chosen at runtime
-     - :doc:`Concept <../ROS-Framework/client-libraries/About-Different-Middleware-Vendors>`, :doc:`How-to Guide <../Get-Started/Installation/RMW-Implementations/Working-with-multiple-RMW-implementations>`
+   * - Support for :doc:`multiple DDS implementations <../ROS-Framework/middleware/About-Different-Middleware-Vendors>`, chosen at runtime
+     - :doc:`Concept <../ROS-Framework/middleware/About-Different-Middleware-Vendors>`, :doc:`How-to Guide <../Get-Started/Installation/RMW-Implementations/Working-with-multiple-RMW-implementations>`
      - Currently Eclipse Cyclone DDS, eProsima Fast DDS, and RTI Connext DDS are fully supported.
    * - Common core client library that is wrapped by language-specific libraries
      - :doc:`Details <../ROS-Framework/About-Client-Libraries>`
@@ -66,7 +85,7 @@ For planned future development, see the :doc:`Roadmap <Roadmap>`.
      - `Article <https://design.ros2.org/articles/topic_and_service_names.html>`__
      -
    * - Static remapping of ROS names
-     - :doc:`How-to Guide <../Developer-Tools/Introspection-and-analysis/Node-arguments>`
+     - :doc:`How-to Guide <../Developer-Tools/Launch/Node-arguments>`
      -
    * - Demos of an all-ROS 2 mobile robot
      - `Demo <https://github.com/ros2/turtlebot2_demo>`__
@@ -102,3 +121,10 @@ The following are a few high-profile packages which are available in the latest 
 * `rosbag2 <https://index.ros.org/r/rosbag2/>`__
 * `RQt <https://index.ros.org/r/rqt/>`__
 * `RViz2 <https://index.ros.org/r/rviz/>`__
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

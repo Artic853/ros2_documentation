@@ -2,8 +2,27 @@
 
   The-ROS2-Project/Adopters/Adopters
 
-ROS 2 Adopters
+.. meta::
+   :contentType: reference
+   :experience: beginner, intermediate, expert
+   :area: community
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+ROS 2 adopters
 ==============
+
+.. short-description::
+   ROS is used by organizations and projects across industry, research, education, and the wider robotics community.
+   This article provides a community-maintained directory of ROS adopters and explains how you can add your own organization or project.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
+   :local:
 
 This page showcases organizations and projects using ROS in any capacity.
 It is a community-maintained, self-reported directory.
@@ -19,3 +38,10 @@ To add your organization or project, see :doc:`Adopters/Add-Your-Project`.
    Adopters/Add-Your-Project
 
 .. adopters-table::
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

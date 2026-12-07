@@ -1,10 +1,26 @@
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Tf2/Writing-A-Tf2-Listener-Cpp
     Tutorials/Intermediate/Tf2/Writing-A-Tf2-Listener-Cpp
 
-Writing a listener (C++)
-========================
+Writing a listener (C++) — tutorial
+===================================
+
+.. short-description::
+   tf2 lets you track how coordinate frames relate to each other over time.
+   This tutorial shows how to write a C++ listener node that uses tf2 transformations in a turtlesim demo.
+   After completing it, you can build and run a listener that makes one turtle follow another.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Learn how to use tf2 to get access to frame transformations.
 
@@ -80,8 +96,8 @@ Open the file using your preferred text editor.
     #include "geometry_msgs/msg/twist.hpp"
     #include "rclcpp/rclcpp.hpp"
     #include "tf2/exceptions.hpp"
-    #include "tf2_ros/transform_listener.h"
-    #include "tf2_ros/buffer.h"
+    #include "tf2_ros/transform_listener.hpp"
+    #include "tf2_ros/buffer.hpp"
     #include "turtlesim_msgs/srv/spawn.hpp"
 
     using namespace std::chrono_literals;
@@ -207,6 +223,8 @@ Open the file using your preferred text editor.
       return 0;
     }
 
+.. include:: ../../../../_internal/Rclcpp-Convenience-Header-Note.rst
+
 1.1 Examine the code
 ~~~~~~~~~~~~~~~~~~~~
 
@@ -217,7 +235,7 @@ The ``tf2_ros`` contains a ``TransformListener`` class that makes the task of re
 
 .. code-block:: C++
 
-    #include "tf2_ros/transform_listener.h"
+    #include "tf2_ros/transform_listener.hpp"
 
 Here, we create a ``TransformListener`` object.
 Once the listener is created, it starts receiving tf2 transformations over the wire, and buffers them for up to 10 seconds.
@@ -260,7 +278,7 @@ All this is wrapped in a try-catch block to handle possible exceptions.
 
 The resulting transformation represents the position and orientation of the target turtle relative to ``turtle2``.
 The angle between the turtles is then used to calculate a velocity command to follow the target turtle.
-For more general information about tf2 see also the :doc:`tf2 page in the Concepts section <../../../interfaces/About-Tf2/About-Tf2>`.
+For more general information about tf2 see also the :doc:`About tf2 <../../../interfaces/Working-with-interfaces/About-Tf2/About-Tf2>` page.
 
 1.2 CMakeLists.txt
 ~~~~~~~~~~~~~~~~~~
@@ -426,3 +444,10 @@ Summary
 
 In this tutorial you learned how to use tf2 to get access to frame transformations.
 You also have finished writing your own turtlesim demo that you first tried in :doc:`Introduction to tf2 <../../../interfaces/Working-with-interfaces/Introduction-To-Tf2/Introduction-To-Tf2>` tutorial.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

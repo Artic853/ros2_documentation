@@ -3,10 +3,26 @@
   Guides/Launch-file-different-formats
   How-To-Guides/Launch-file-different-formats
 
-Using XML, YAML, and Python for ROS 2 Launch Files
-==================================================
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: node-management, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
+Using XML, YAML, and Python for ROS Launch Files - how-to
+=========================================================
+
+.. short-description::
+   ROS launch files can be written in XML, YAML, or Python depending on the needs of your application.
+   This article compares the three formats by showing how each one performs the same launch tasks.
+   After you follow these examples, you can choose and run the launch file format that best fits your project.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -94,11 +110,6 @@ To test that the remapping is working, you can control the turtles by running th
 XML, YAML, or Python: Which should I use?
 -----------------------------------------
 
-.. note::
-
-  Launch files in ROS 1 were written in XML, so XML may be the most familiar to people coming from ROS 1.
-  To see what's changed, you can visit :doc:`../../Migration-and-Upgrades/Migrating-from-ROS1/Migrating-Launch-Files`.
-
 For most applications the choice of which ROS 2 launch format comes down to developer preference.
 However, if your launch file requires flexibility that you cannot achieve with XML or YAML, you can use Python to write your launch file.
 Using Python for ROS 2 launch is more flexible because of following two reasons:
@@ -107,3 +118,10 @@ Using Python for ROS 2 launch is more flexible because of following two reasons:
 * `ros2/launch <https://github.com/ros2/launch>`_ (general launch features) and `ros2/launch_ros <https://github.com/ros2/launch_ros>`_ (ROS 2 specific launch features) are written in Python and thus you have lower level access to launch features that may not be exposed by XML and YAML.
 
 That being said, a launch file written in Python may be more complex and verbose than one in XML or YAML.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

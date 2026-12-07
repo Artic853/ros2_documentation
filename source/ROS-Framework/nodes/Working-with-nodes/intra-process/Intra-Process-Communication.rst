@@ -4,10 +4,26 @@
     Tutorials/Intra-Process-Communication
     Tutorials/Demos/Intra-Process-Communication
 
-Setting up efficient intra-process communication
-================================================
+.. meta::
+   :contentType: tutorial
+   :experience: expert
+   :area: nodes, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
+Setting up efficient intra-process communication — tutorial
+===========================================================
+
+.. short-description::
+   Intra-process communication can improve performance when multiple ROS nodes run in the same process.
+   This article shows how to install and run the intra-process demos, and how to interpret message addresses to confirm when zero-copy transport is being used.
+   After following it, you can evaluate common pipeline layouts and identify when copies are avoided.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -164,7 +180,9 @@ In this case, since they only come once per second, usually only the first messa
 Finally, you can see that "Published message..." and "Received message ..." lines with the same value also have the same address.
 This shows that the address of the message being received is the same as the one that was published and that it is not a copy.
 This is because we're publishing and subscribing with ``std::unique_ptr``\ s which allow ownership of a message to be moved around the system safely.
-You can also publish and subscribe with ``const &`` and ``std::shared_ptr``, but zero-copy will not occur in that case.
+You can also subscribe using a ``const std::shared_ptr<const T> &`` (``ConstSharedPtr``) callback, which shares immutable ownership of the message and achieves zero-copy even with multiple subscribers, so long as a ``std::unique_ptr`` was passed to the publisher.
+A ``const T &`` callback behaves identically, as it is delivered from that same shared, immutable message; the only difference is that the reference is not valid once the callback returns, so such a subscriber cannot retain the message.
+A mutable ``std::shared_ptr<T>`` callback (which is deprecated) instead takes ownership of the message: it is zero-copy when it is the only subscriber, but forces a copy for all but one subscriber once there is more than one.
 
 The cyclic pipeline demo
 ^^^^^^^^^^^^^^^^^^^^^^^^
@@ -378,6 +396,9 @@ It can be, however, delivered to one of them.
 Which one would get the original pointer is not defined, but instead is simply the last to be delivered.
 And so one of the images being viewed is the original, with all the pointers the same, and the other is a copy of the original image, made between the ``watermark_node`` and one of the ``image_view_node`` instances, which will have a different pointer for the third line of text.
 
+To avoid this copy in a one-to-many pipeline, subscribers can use a ``ConstSharedPtr`` (i.e. ``const std::shared_ptr<const T> &``) or a ``const T &`` callback instead of ``UniquePtr``.
+The message is promoted from the published ``UniquePtr`` to a ``ConstSharedPtr``, which is delivered to all intra-process subscribers as a single immutable shared object, without copying.
+
 Pipeline with inter-process viewer
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -392,3 +413,10 @@ This will look something like this:
 It's hard to pause both images at the same time so the images may not line up, but the important thing to notice is that the ``image_pipeline_all_in_one`` image view shows the same address for each step.
 This means that the intra-process zero-copy is preserved even when an external view is subscribed as well.
 You can also see that the inter-process image view has different process IDs for the first two lines of text and the process ID of the standalone image viewer in the third line of text.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

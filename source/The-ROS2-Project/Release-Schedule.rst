@@ -1,5 +1,24 @@
+.. meta::
+   :contentType: reference
+   :experience: beginner, intermediate, expert
+   :area: community
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 Release Schedule
 ================
+
+.. short-description::
+   ROS distributions follow a regular release schedule to balance access to new features with long-term platform stability.
+   This article describes release frequency, target platforms, support lifetimes, and version numbering so you can understand how ROS releases are planned and maintained.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
+   :local:
 
 Frequency
 ---------
@@ -43,3 +62,10 @@ Releases and support duration
 - May 2027: M Turtle: non-LTS release, supported for 1.5 years
 - May 2028: N Turtle: LTS release, supported for 5 years
 - and so on, alternating annually between LTS and non-LTS releases
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

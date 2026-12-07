@@ -2,12 +2,27 @@
 
   Roadmap
 
+.. meta::
+   :contentType: about
+   :experience: beginner, intermediate, expert
+   :area: community
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. _Roadmap:
 
 Roadmap
 =======
 
-.. contents:: Table of Contents
+.. short-description::
+   ROS development roadmaps help users and contributors understand which features and improvements are planned for upcoming distributions.
+   This article describes current roadmap items, planned releases, and contribution resources so you can track future work or get involved in ROS development.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -19,7 +34,7 @@ Lyrical Luth
 ------------
 
 Lyrical Luth is the ROS 2 release expected in May 2026.
-See the :doc:`release page <../Get-Started/Releases/Release-Lyrical-Luth>` for a detailed timeline.
+See the :doc:`release page <../Releases/Release-Lyrical-Luth>` for a detailed timeline.
 
 Lyrical Roadmap
 ---------------
@@ -34,7 +49,7 @@ If you'd like to take on one of these tasks, please :doc:`get in touch with us <
 Planned releases
 ----------------
 
-Please see the :doc:`Distributions page <../Get-Started/Releases>` for the timeline of and information about future distributions.
+Please see the :doc:`Distributions page <../Releases>` for the timeline of and information about future distributions.
 
 Contributing to ROS 2
 ---------------------
@@ -48,3 +63,10 @@ Here are a few resources to get you going.
 4. The core code for ROS 2 is in the `ros2 GitHub organization <https://github.com/ros2>`__.
 5. The forum discussing ROS 2 design is `Open Robotics Discourse's ROS category <https://discourse.openrobotics.org/c/ros/111>`__.
 6. Questions should be asked on `Robotics Stack Exchange <https://robotics.stackexchange.com/>`__\ , make sure to include at least the ``ros2`` tag and the rosdistro version you are running, e.g. ``{DISTRO}``.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

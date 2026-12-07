@@ -5,10 +5,26 @@
    Concepts/About-RQt
    Concepts/Intermediate/About-RQt
 
-Overview and usage of RQt
-=========================
+.. meta::
+   :contentType: about
+   :experience: intermediate
+   :area: visualization, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
+Overview and using RQt
+======================
+
+.. short-description::
+   RQt provides a flexible graphical framework for running ROS tools and plugins in a shared, dockable interface.
+   This article introduces RQt, explains how to run available plugins, and describes the main components and advantages of using the RQt framework.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
    :local:
 
 Overview
@@ -82,3 +98,10 @@ Further Reading
 * ROS 2 Discourse `announcement of porting to ROS 2 <https://discourse.openrobotics.org/t/rqt-in-ros2/6428>`__)
 * `RQt for ROS 1 documentation <https://wiki.ros.org/rqt>`__
 * Brief overview of RQt (from `a Willow Garage intern blog post <http://web.archive.org/web/20130518142837/http://www.willowgarage.com/blog/2012/10/21/ros-gui>`__)
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

@@ -3,10 +3,26 @@
    Concepts/About-Composition
    Concepts/Intermediate/About-Composition
 
+.. meta::
+   :contentType: about
+   :experience: intermediate
+   :area: nodes, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 Composition
 ===========
 
-.. contents:: Table of Contents
+.. short-description::
+   Composition lets you decide how ROS nodes are arranged into processes when an application is deployed.
+   This article explains ROS components, component containers, and the main ways to write, register, and use composable nodes.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
    :local:
 
 ROS 1 - Nodes vs. Nodelets
@@ -136,3 +152,10 @@ Practical application
 ---------------------
 
 Try the :doc:`Composition demos <Working-with-nodes/Composition>`.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

@@ -1,10 +1,26 @@
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Tf2/Writing-A-Tf2-Static-Broadcaster-Cpp
     Tutorials/Intermediate/Tf2/Writing-A-Tf2-Static-Broadcaster-Cpp
 
-Writing a static broadcaster (C++)
-==================================
+Writing a static broadcaster (C++) — tutorial
+=============================================
+
+.. short-description::
+   Static transforms define fixed relationships between coordinate frames, such as a robot base and a sensor frame.
+   This article describes how to write, build, and run a C++ static transform broadcaster with ``tf2``.
+   After following the steps, you will be able to publish and verify static transforms for fixed frames.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Learn how to broadcast static coordinate frames to tf2.
 
@@ -96,7 +112,7 @@ Open the file using your preferred text editor.
     #include "geometry_msgs/msg/transform_stamped.hpp"
     #include "rclcpp/rclcpp.hpp"
     #include "tf2/LinearMath/Quaternion.hpp"
-    #include "tf2_ros/static_transform_broadcaster.h"
+    #include "tf2_ros/static_transform_broadcaster.hpp"
 
     class StaticFramePublisher : public rclcpp::Node
     {
@@ -165,6 +181,8 @@ Open the file using your preferred text editor.
       return 0;
     }
 
+.. include:: ../../../../_internal/Rclcpp-Convenience-Header-Note.rst
+
 2.1 Examine the code
 ~~~~~~~~~~~~~~~~~~~~
 
@@ -183,12 +201,12 @@ Afterward, ``rclcpp`` is included so its ``rclcpp::Node`` class can be used.
     #include "rclcpp/rclcpp.hpp"
 
 ``tf2::Quaternion`` is a class for a quaternion that provides convenient functions for converting Euler angles to quaternions and vice versa.
-We also include ``tf2_ros/static_transform_broadcaster.h`` to use the ``StaticTransformBroadcaster`` to make the publishing of static transforms easy.
+We also include ``tf2_ros/static_transform_broadcaster.hpp`` to use the ``StaticTransformBroadcaster`` to make the publishing of static transforms easy.
 
 .. code-block:: C++
 
     #include "tf2/LinearMath/Quaternion.hpp"
-    #include "tf2_ros/static_transform_broadcaster.h"
+    #include "tf2_ros/static_transform_broadcaster.hpp"
 
 The ``StaticFramePublisher`` class constructor initializes the node with the name ``static_turtle_tf2_broadcaster``.
 Then, ``StaticTransformBroadcaster`` is created, which will send one static transformation upon the startup.
@@ -438,3 +456,10 @@ Summary
 In this tutorial you learned how static transforms are useful to define static relationships between frames, like ``mystaticturtle`` in relation to the ``world`` frame.
 In addition, you learned how static transforms can be useful for understanding sensor data, such as from laser scanners, by relating the data to a common coordinate frame.
 Finally, you wrote your own node to publish static transforms to tf2 and learned how to publish required static transformations using ``static_transform_publisher`` executable and launch files.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

@@ -1,7 +1,23 @@
-GPU buffer transport with ``rosidl::Buffer``
-============================================
+.. meta::
+   :contentType: tutorial
+   :experience: expert
+   :area: interfaces, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
+Transporting GPU buffers with ``rosidl::Buffer`` - tutorial
+===========================================================
+
+.. short-description::
+   High-bandwidth perception and tensor workloads can benefit from keeping large payloads in GPU memory.
+   This tutorial builds and runs a CUDA-backed ``rosidl::Buffer`` demo that compares zero-copy GPU transport with CPU serialization.
+   After following it, you will understand how to run the demo and interpret its throughput results.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -214,7 +230,7 @@ You can reproduce them with:
 
 The CUDA path maintains high throughput across resolutions because the
 zero-copy IPC transfer only carries a handle, not the pixel data.
-The CPU path must copy frames from GPU to host and serialise them through
+The CPU path must copy frames from GPU to host and serialize them through
 the middleware, so throughput drops as image size grows.
 At 4K (31.6 MB per frame) the CUDA backend is roughly 6x faster than the
 raw CPU path.
@@ -246,3 +262,10 @@ Where to go next
   guide applied to your own nodes.
 * :doc:`Writing-a-Buffer-Backend` if you want to implement a
   backend for a different memory domain.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

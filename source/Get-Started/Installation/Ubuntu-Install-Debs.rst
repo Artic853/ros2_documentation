@@ -1,3 +1,10 @@
+.. meta::
+   :contentType: how-to
+   :experience: beginner, intermediate
+   :area: installation
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
    Installation/Linux-Install-Debians
@@ -7,8 +14,35 @@
 Installing on Ubuntu - how-to
 =============================
 
+.. short-description::
+   ROS is supported on a range of Ubuntu platforms through deb packages.
+   This article describes how to configure the required repositories and install ROS on Ubuntu.
+   After you follow these steps, you will have a working ROS installation on Ubuntu.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. Temporary: remove this warning after the first Rolling sync to the main repository for Ubuntu Resolute.
+   See https://github.com/ros2/ros2_documentation/issues/7519
+
+.. warning::
+
+   Rolling Ridley deb packages for Ubuntu Resolute Raccoon (26.04) are not yet available in the main ROS apt repository.
+   Until they are synchronized, installing ``ros-rolling-desktop`` or ``ros-rolling-ros-base`` fails with ``Unable to locate package``.
+
+   To install Rolling on Resolute now, follow the steps on this page and, right after you install the ``ros2-apt-source`` package, switch to the ``ros-testing`` repository:
+
+   .. code-block:: console
+
+      $ sudo apt update && sudo apt install ros2-testing-apt-source
+
+   This replaces the ``ros2-apt-source`` package, because only one of the two repositories can be enabled at a time.
+   The ``ros-testing`` repository contains pre-release binaries, see :doc:`Testing with pre-release binaries <../../Developer-Tools/Debugging/Testing/Testing>` for details.
+   If you need a stable distribution on Resolute, install `Lyrical Luth <https://docs.ros.org/en/lyrical/Get-Started/Installation/Ubuntu-Install-Debs.html>`__ instead.
+
 .. contents:: Contents
-   :depth: 3
+   :depth: 2
    :local:
 
 Summary
@@ -71,7 +105,7 @@ Steps
       .. code-block:: console
 
          $ sudo apt update && sudo apt install curl -y
-         $ export ROS_APT_SOURCE_VERSION=$(curl -s https://api.github.com/repos/ros-infrastructure/ros-apt-source/releases/latest | grep -F "tag_name" | awk -F'"' '{print $4}')
+         $ export ROS_APT_SOURCE_VERSION=$(curl -fsSL -o /dev/null -w '%{url_effective}' https://github.com/ros-infrastructure/ros-apt-source/releases/latest | awk -F/ '{print $NF}')
          $ curl -L -o /tmp/ros2-apt-source.deb "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-apt-source_${ROS_APT_SOURCE_VERSION}.$(. /etc/os-release && echo ${UBUNTU_CODENAME:-${VERSION_CODENAME}})_all.deb"
          $ sudo dpkg -i /tmp/ros2-apt-source.deb
 
@@ -174,15 +208,17 @@ After the installation is complete, you can proceed with :doc:`configuring your 
 
 We recommend that you get familiar with key ROS concepts and check out the tutorials:
 
-* :doc:`First steps with ROS - learning path <../../First-Steps>`
+* :doc:`Taking first steps with ROS - learning path <../../First-Steps>`
 
 Related content
 ---------------
 
-More articles:
+Related articles:
 
 * :doc:`Create a workspace <../../ROS-Framework/client-libraries/Working-with-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace>`
-* :doc:`About ROS <../About-ROS/About-ROS>`
+* :doc:`About ROS <../../About-ROS>`
+
+.. ros-related-articles::
 
 Packages/reference:
 
@@ -223,3 +259,6 @@ How do I uninstall ROS?
       $ sudo apt update
       $ sudo apt autoremove
       $ sudo apt upgrade # Consider upgrading for packages previously shadowed.
+
+How to I install an older version of a distro?
+   Use the :doc:`snapshot repository <Snapshot-Repository>`.

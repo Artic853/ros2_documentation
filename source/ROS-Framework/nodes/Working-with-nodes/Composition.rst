@@ -4,10 +4,26 @@
     Tutorials/Composition
     Tutorials/Intermediate/Composition
 
-Composing multiple nodes in a single process
-============================================
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: nodes, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
+Composing multiple nodes in a single process — tutorial
+=======================================================
+
+.. short-description::
+   Composing nodes in a single process can reduce overhead and simplify deployment for systems made from reusable components.
+   This tutorial shows how to discover, load, configure, and unload composable nodes.
+   After completing it, you can choose and run the composition approach that fits your application.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -382,10 +398,6 @@ The following extra arguments are supported.
      - Boolean
      - False
      - Enable intra-process communication in the component node.
-   * - ``enable_topic_statistics``
-     - Boolean
-     - False
-     - Enable a topic statistics publisher in the component node.
    * - ``start_parameter_services``
      - Boolean
      - True
@@ -429,3 +441,10 @@ To create a component that is not derived from a node, follow these guidelines:
 Here's an example of a component that is not derived from a node, which listens to a ROS topic: `node_like_listener_component <https://github.com/ros2/demos/blob/{REPOS_FILE_BRANCH}/composition/src/node_like_listener_component.cpp>`__.
 
 For more information on this topic, you can refer to this `discussion <https://github.com/ros2/rclcpp/issues/2110#issuecomment-1454228192>`__.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

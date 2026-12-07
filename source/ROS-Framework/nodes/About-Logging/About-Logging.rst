@@ -4,14 +4,30 @@
     Concepts/About-Logging
     Concepts/Intermediate/About-Logging
 
-Logging and logger configuration
-================================
+.. meta::
+   :contentType: about
+   :experience: intermediate
+   :area: nodes, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
+Logging
+=======
+
+.. short-description::
+   ROS logging helps you monitor node behavior and diagnose problems by sending logs to console output, log files, and the ``/rosout`` topic.
+   This article describes the available logging severities, APIs, configuration options, environment, and implementations.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
    :local:
 
-Overview
---------
+Logging and logger configuration
+--------------------------------
 
 The logging subsystem in ROS 2 aims to deliver logging messages to a variety of targets, including:
 
@@ -382,3 +398,10 @@ Logging usage
 
     * See the `rclpy examples <https://github.com/ros2/examples/blob/{REPOS_FILE_BRANCH}/rclpy/services/minimal_client/examples_rclpy_minimal_client/client.py>`__ for example usage of a node's logger.
     * See the `rclpy tests <https://github.com/ros2/rclpy/blob/{REPOS_FILE_BRANCH}/rclpy/test/test_logging.py>`__ for example usage of keyword arguments (e.g. ``skip_first``, ``once``).
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

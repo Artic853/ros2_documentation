@@ -4,8 +4,24 @@
     Tutorials/Launch/Using-Event-Handlers
     Tutorials/Intermediate/Launch/Using-Event-Handlers
 
-Using event handlers
-====================
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: node-management, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+Using event handlers - tutorial
+===============================
+
+.. short-description::
+   Event handlers let launch files react to process events and modify launch behavior while a ROS system is running.
+   This article shows how to register event handlers for process start, output, completion, exit, and shutdown events.
+   After you follow these steps, you can use event handlers to monitor processes and trigger launch actions dynamically.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Learn about event handlers in ROS 2 launch files
 
@@ -13,7 +29,7 @@ Using event handlers
 
 **Time:** 15 minutes
 
-.. contents:: Table of Contents
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -133,3 +149,10 @@ Summary
 
 In this tutorial, you learned about using event handlers in launch files.
 You learned about their syntax and usage examples to define a complex set of rules to dynamically modify launch files.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

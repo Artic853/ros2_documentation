@@ -1,9 +1,25 @@
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: interfaces, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Demos/Wait-for-Acknowledgment
 
-Wait for acknowledgment
-=======================
+Wait for acknowledgment — tutorial
+==================================
+
+.. short-description::
+   Publisher-subscriber communication does not confirm message receipt by default.
+   This article shows how to use wait for acknowledgment so a publisher can check whether subscriptions have received sent messages.
+   After following this tutorial, you can run the demo and interpret the acknowledgment result before publisher shutdown.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Wait for acknowledgment of messages sent by a publisher.
 
@@ -11,8 +27,8 @@ Wait for acknowledgment
 
 **Time:** 10 minutes
 
-.. contents:: Table of Contents
-   :depth: 1
+.. contents:: Contents
+   :depth: 2
    :local:
 
 Overview
@@ -94,4 +110,8 @@ If not, it will print a message indicating that not all subscribers acknowledged
 Related content
 ---------------
 
-- `Wait-for-Acknowledgment example with rclpy <https://github.com/ros2/examples/blob/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_publisher/examples_rclpy_minimal_publisher/publisher_member_function_with_wait_for_all_acked.py>`__.
+Related articles:
+
+* `Wait-for-Acknowledgment example with rclpy <https://github.com/ros2/examples/blob/{REPOS_FILE_BRANCH}/rclpy/topics/minimal_publisher/examples_rclpy_minimal_publisher/publisher_member_function_with_wait_for_all_acked.py>`__
+
+.. ros-related-articles::

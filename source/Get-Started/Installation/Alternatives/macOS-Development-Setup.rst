@@ -1,13 +1,29 @@
+.. meta::
+   :contentType: how-to
+   :experience: expert
+   :area: installation
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
   Installation/Rolling/OSX-Development-Setup
   Installation/macOS-Development-Setup
   Installation/Alternatives/macOS-Development-Setup
 
-macOS (source)
-==============
+Installing on macOS (source) - how-to
+=====================================
 
-.. contents:: Table of Contents
+.. short-description::
+   Building ROS from source on macOS lets you use a development checkout when binary packages are not the right fit.
+   In this article, you will learn how to prepare macOS, install dependencies, fetch the source code, build the workspace, and run examples.
+   After you follow these steps, you will have a working ROS source installation on macOS.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -25,7 +41,6 @@ Install prerequisites
 ^^^^^^^^^^^^^^^^^^^^^
 
 You need the following things installed to build ROS 2:
-
 
 #.
    **Xcode**
@@ -51,7 +66,6 @@ You need the following things installed to build ROS 2:
 #.
    **brew** *(needed to install more stuff; you probably already have this)*:
 
-
    * Follow installation instructions at http://brew.sh/
    *
      *Optional*: Check that ``brew`` is happy with your system configuration by running:
@@ -69,7 +83,7 @@ You need the following things installed to build ROS 2:
 
       $ brew install asio assimp bison bullet cmake console_bridge cppcheck \
         cunit eigen freetype graphviz opencv openssl orocos-kdl pcre poco \
-        pyqt@5 python qt@5 sip spdlog tinyxml2
+        pyqt@5 python qt@5 sip spdlog tinyxml2 googletest
 
 #.
    Setup some environment variables:
@@ -108,7 +122,6 @@ You need the following things installed to build ROS 2:
 #.
    *Optional*: if you want to build the ROS 1<->2 bridge, then you must also install ROS 1:
 
-
    * Start with the normal install instructions: http://wiki.ros.org/kinetic/Installation/OSX/Homebrew/Source
    *
      When you get to the step where you call ``rosinstall_generator`` to get the source code, here's an alternate invocation that brings in just the minimum required to produce a useful bridge:
@@ -117,7 +130,6 @@ You need the following things installed to build ROS 2:
 
         $ rosinstall_generator catkin common_msgs roscpp rosmsg --rosdistro kinetic --deps --wet-only --tar > kinetic-ros2-bridge-deps.rosinstall
         $ wstool init -j8 src kinetic-ros2-bridge-deps.rosinstall
-
 
      Otherwise, just follow the normal instructions, then source the resulting ``install_isolated/setup.bash`` before proceeding here to build ROS 2.
 
@@ -159,6 +171,18 @@ Run the ``colcon`` tool to build everything (more on using ``colcon`` in :doc:`t
 
 Note: due to an unresolved issue with SIP, Qt@5, and PyQt5, we need to disable ``python_qt_binding`` to have the build succeed.
 This will be removed when the issue is resolved, see: https://github.com/ros-visualization/python_qt_binding/issues/103
+
+
+.. note::
+
+   If ``colcon`` and the Python packages above were installed into a different Python than the one CMake finds by default (for example with ``pyenv`` or a virtual environment),
+   the build can fail with ``ModuleNotFoundError: No module named 'catkin_pkg'``.
+
+   In that case, tell CMake which interpreter to use:
+
+   .. code-block:: console
+
+      $ colcon build --symlink-install --packages-skip-by-dep python_qt_binding --cmake-args -DPython3_EXECUTABLE=$(which python3)
 
 Setup environment
 -----------------
@@ -216,3 +240,10 @@ Uninstall
    .. code-block:: console
 
       $ rm -rf ~/ros2_{DISTRO}
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

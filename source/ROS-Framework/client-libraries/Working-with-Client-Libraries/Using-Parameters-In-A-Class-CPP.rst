@@ -1,3 +1,10 @@
+.. meta::
+   :contentType: tutorial
+   :experience: beginner
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Using-Parameters-In-A-Class-CPP
@@ -5,8 +12,17 @@
 
 .. _CppParamNode:
 
-Using parameters in a class (C++)
-=================================
+Using parameters in a class (C++) — tutorial
+============================================
+
+.. short-description::
+   Parameters let you configure node behaviour without changing and rebuilding code.
+   This article shows how to create a C++ node with a custom ROS parameter, then set that parameter from the command line or a launch file.
+   After completing the steps, you can build, run, and update a parameterised C++ node.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Create and run a class with ROS parameters using C++.
 
@@ -110,6 +126,8 @@ Inside the ``ros2_ws/src/cpp_parameters/src`` directory, create a new file calle
       rclcpp::shutdown();
       return 0;
     }
+
+.. include:: ../../../_internal/Rclcpp-Convenience-Header-Note.rst
 
 2.1 Examine the code
 ~~~~~~~~~~~~~~~~~~~~
@@ -436,5 +454,9 @@ Now that you have some packages and ROS 2 systems of your own, the :doc:`next tu
 Related content
 ---------------
 
+Related articles:
+
 * For more detailed information about using YAML files to load parameters, please refer to :ref:`this section <Parameters>` of Managing large projects tutorial.
 * If you want to learn, how to monitor and respond to parameter changes, check out :doc:`Monitoring for parameter changes (C++) <../../parameters/Working-with-parameters/Monitoring-For-Parameter-Changes-CPP>` tutorial.
+
+.. ros-related-articles::

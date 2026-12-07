@@ -2,10 +2,26 @@
 
     How-To-Guides/Releasing/Release-Team-Repository
 
-Release Team / Repository
-=========================
+.. meta::
+   :contentType: how-to
+   :experience: intermediate
+   :area: builds, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
+Release Team / Repository - how-to
+==================================
+
+.. short-description::
+   Release repositories must be hosted and maintained with the correct team access before packages can be released.
+   This article explains how ``ros2-gbp`` organizes release teams and release repositories, and which issue templates to use.
+   After you follow it, you can request team membership, create a release team, or set up a release repository.
+
+.. showmeta::
+    :order: area, contentType, experience
+    :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -84,3 +100,10 @@ If you have previously released your packages for ROS 2, when raising the `Add N
    Since stable distributions created from Rolling will start with release repositories in the ros2-gbp organization it is recommend that you use the ros2-gbp release repositories for all ROS 2 distributions to avoid fragmenting the release information.
 
    A ros2-gbp release repository may become a hard requirement for all distros in the future and maintaining a single release repository for all ROS 2 distributions simplifies the maintenance of releases for both the Rolling distribution maintainers and package maintainers.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

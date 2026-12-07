@@ -1,10 +1,26 @@
+.. meta::
+   :contentType: tutorial
+   :experience: beginner
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Pluginlib
     Tutorials/Beginner-Client-Libraries/Pluginlib
 
-Creating and using plugins (C++)
-================================
+Creating and using plugins (C++) — tutorial
+===========================================
+
+.. short-description::
+   ``pluginlib`` lets ROS packages load classes at runtime without directly linking against their implementations.
+   This tutorial shows how to define a C++ base class, export plugin implementations, and load them with ``pluginlib``.
+   After completing it, you can build, register, inspect, and run a simple plugin-based application.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Learn to create and load a simple plugin using ``pluginlib``.
 
@@ -13,7 +29,7 @@ Creating and using plugins (C++)
 **Time:** 20 minutes
 
 .. contents:: Contents
-   :depth: 3
+   :depth: 2
    :local:
 
 Background
@@ -376,3 +392,10 @@ Summary
 
 Congratulations!
 You've just written and used your first plugins.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

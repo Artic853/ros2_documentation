@@ -1,3 +1,10 @@
+.. meta::
+   :contentType: about
+   :experience: expert
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
    Concepts/About-Internal-Interfaces
@@ -6,7 +13,16 @@
 Internal ROS 2 interfaces
 =========================
 
-.. contents:: Table of Contents
+.. short-description::
+   Internal ROS interfaces provide the lower-level APIs used to build client libraries and connect the ROS stack to middleware implementations.
+   This article describes the ``rmw`` and ``rcl`` interfaces, how they fit into the client library architecture, and when developers might need to work with them.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
    :local:
 
 .. include:: ../../../../global_substitutions.txt
@@ -149,7 +165,7 @@ The ``rmw`` |package| contains the C headers which define the interface, the imp
 
 For a definition of the ``rmw`` |API|, see `the rmw docs <http://docs.ros.org/en/{DISTRO}/p/rmw/>`_.
 
-For a more practical in-depth overview of how ROS 2 integrates with different middleware implementations, see :doc:`the middleware implementation tutorial <../Working-with-Client-Libraries/Creating-An-RMW-Implementation>`.
+For a more practical in-depth overview of how ROS 2 integrates with different middleware implementations, see :doc:`the middleware implementation tutorial <../../middleware/Creating-An-RMW-Implementation>`.
 
 The ``rosidl`` repository
 -------------------------
@@ -239,3 +255,10 @@ These are mainly used for error handling, commandline argument parsing, and logg
 The ``rcutils`` |API| and implementation are located in the `ros2/rcutils <https://github.com/ros2/rcutils>`_ repository on |GitHub|_ which contains the interface as C headers.
 
 For a complete definition of the ``rcutils`` |API|, see `the rcutils docs <https://docs.ros.org/en/{DISTRO}/p/rcutils/>`_.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

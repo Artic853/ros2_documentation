@@ -3,10 +3,26 @@
     Tutorials/URDF/Using-Xacro-to-Clean-Up-a-URDF-File
     Tutorials/Intermediate/URDF/Using-Xacro-to-Clean-Up-a-URDF-File
 
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: builds, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. _URDFXacro:
 
-Using Xacro to clean up your code
-=================================
+Using Xacro to clean up your code - tutorial
+============================================
+
+.. short-description::
+   Xacro helps keep robot description files concise, readable, and easier to maintain.
+   This article explains how to use xacro properties, math, macros, and launch integration to simplify URDF files.
+   After you follow it, you can generate cleaner robot models with less repeated XML.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Learn some tricks to reduce the amount of code in a URDF file using Xacro
 
@@ -283,3 +299,10 @@ You can use a macro and some simple math to reduce the amount of code you have t
   In the case that you change the size of your robot, changing a property with some math to calculate the joint offset will save a lot of trouble.
 * Common Trick 3: Using a reflect parameter, and setting it to 1 or -1.
   See how we use the reflect parameter to put the legs on either side of the body in the base_to_${prefix}_leg origin.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

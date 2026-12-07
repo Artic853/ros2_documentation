@@ -1,11 +1,22 @@
+.. meta::
+   :contentType: how-to
+   :experience: beginner, intermediate, expert
+   :area: installation
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Installation/Windows-Install-Binary
 
-Windows (binary)
-================
+Installing on Windows (binary) - how-to
+=======================================
 
-.. contents:: Table of Contents
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
 
@@ -51,10 +62,9 @@ ROS 2 uses `conda-forge <https://conda-forge.org/>`__ as a backend for packages,
 Install pixi
 ^^^^^^^^^^^^
 
-Use use the instructions on https://pixi.sh/latest/ to install ``pixi`` either with the Windows Installer or using command line in your opened Command Prompt terminal.
+Use the instructions on https://pixi.sh/latest/ to install ``pixi`` either with the Windows Installer or using command line in your opened Command Prompt terminal.
 
 Once ``pixi`` has been installed, close the Command Prompt session and start it again, which will ensure ``pixi`` is on the PATH.
-
 
 Install ROS 2
 -------------
@@ -66,6 +76,16 @@ Instead you may download nightly `prerelease binaries <https://github.com/ros2/r
 * Unpack the zip file somewhere on your system (we'll assume ``C:\dev\``).
 * Change the name of the extracted folder to match the distro (we'll assume ``C:\dev\{DISTRO}``)
 
+.. note::
+
+   These binaries are built using the Release build configuration.
+   On Windows (MSVC), this means downstream binaries (e.g., your own nodes) also need to be built using the Release or RelWithDebInfo configuration for ABI compatibility.
+   To build downstream packages using another build configuration, :doc:`build ROS 2 from source <Alternatives/Windows-Development-Setup>`.
+   For example, using Debug:
+
+   .. code-block:: console
+
+      $ colcon build --cmake-args -DCMAKE_BUILD_TYPE=Debug
 
 Install Pixi dependencies
 ^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -80,12 +100,11 @@ Go to the folder where you unzipped the ROS 2 prereleased binaries and install t
 Run preinstall installation script
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Run the preinstall installation setup script to make sure that the zipped file are able to run in the current folder the ROS 2 binaries have been exctrated to:
+Run the preinstall installation setup script to make sure that the extracted files can run in the folder where the ROS 2 binaries were extracted:
 
 .. code-block:: console
 
    $ pixi run python preinstall_setup_windows.py
-
 
 Install additional RMW implementations (optional)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -145,7 +164,6 @@ You should see the ``talker`` saying that it is ``Publishing`` messages and the 
 This verifies both the C++ and Python APIs are working properly.
 Hooray!
 
-
 Next steps
 ----------
 
@@ -167,3 +185,10 @@ Uninstall
    .. code-block:: console
 
       $ rmdir /s /q C:\dev\{DISTRO}
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

@@ -1,3 +1,10 @@
+.. meta::
+   :contentType: about
+   :experience: beginner
+   :area: interfaces, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Concepts/Basic/About-Actions
@@ -5,13 +12,21 @@
 Actions
 =======
 
+.. short-description::
+   Actions in ROS support long-running tasks where a node sends a goal, receives progress feedback, and can cancel the request before it completes.
+   This article explains when to use actions and describes how action clients and action servers work together.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
 .. toctree::
-   :maxdepth: 1
    :hidden:
 
    actions/Working-with-actions
 
-.. contents:: Table of Contents
+.. contents:: Contents
+   :depth: 2
    :local:
 
 In ROS 2, an action refers to a long-running remote procedure call with feedback and the ability to cancel or preempt the goal.
@@ -64,3 +79,10 @@ An action client is an entity that will request a remote action server to perfor
 Following the example above, the action client is the entity that creates the initial message containing the ``order``, and waits for the action server to compute the sequence and return it (with feedback along the way).
 
 Unlike the action server, there can be arbitrary numbers of action clients using the same action name.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

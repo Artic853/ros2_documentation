@@ -1,18 +1,33 @@
+.. meta::
+   :contentType: tutorial
+   :experience: expert
+   :area: interfaces, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Advanced/Topic-Keys/Topic-Keys-Tutorial
 
 .. _topic_keys_tutorial:
 
-Topic Keys Tutorial
-===================
+Topic Keys — tutorial
+=====================
+
+.. short-description::
+   Keyed topics help represent multiple data instances on a single ROS topic while preserving per-instance state.
+   This tutorial shows how to define a keyed IDL message, build a demo package, and compare multiple-topic, single-topic, and keyed-topic sensor designs.
+   After completing it, you can use topic keys to reduce resources and recover late-joining instance state.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 This tutorial aims to demonstrate the use of topic keys by simulating a scenario in which multiple sensors are transmitting their readings to a controller that processes them.
 
-.. contents::
-    :depth: 2
-    :local:
-    :backlinks: none
+.. contents:: Contents
+   :depth: 2
+   :local:
 
 Background
 ----------
@@ -584,3 +599,10 @@ In addition, it uses optimum resources (it only requires one topic and one subsc
 Hence, it is by using topic keys when the reception of the latest status of each instance (sensor) is assured.
 This is because the Quality of Service settings are applied per data instance.
 For learning how to combine keyed topics with content filter topic, please refer to the :ref:`filtered_topic_keys_tutorial`.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

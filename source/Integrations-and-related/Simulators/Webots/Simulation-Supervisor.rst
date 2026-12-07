@@ -1,9 +1,25 @@
+.. meta::
+   :contentType: tutorial
+   :experience: expert
+   :area: simulation, capabilities
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Tutorials/Advanced/Simulators/Webots/Simulation-Supervisor
 
-The Ros2Supervisor Node
-=======================
+Extending the interface with the Ros2Supervisor node - tutorial
+===============================================================
+
+.. short-description::
+   The ``Ros2Supervisor`` node adds services and topics for interacting with a running Webots simulation.
+   This tutorial shows how to enable the supervisor, use simulation time, import nodes, and record animations.
+   After following it, you will be able to extend Webots simulations with supervisor-level control.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 **Goal:** Extend the interface with a default Supervisor robot, named ``Ros2Supervisor``.
 
@@ -147,3 +163,10 @@ Summary
 
 In this tutorial, you learned how to enable the ``Ros2Supervisor`` and how to extend the interface with the Webots simulation.
 The node creates multiple services and topics to interact with and modify the simulation.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

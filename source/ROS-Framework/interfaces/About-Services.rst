@@ -1,16 +1,32 @@
+.. meta::
+   :contentType: about
+   :experience: beginner
+   :area: interfaces, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
     Concepts/Basic/About-Services
 
 Services
 ========
+
+.. short-description::
+   Services in ROS let nodes send requests and receive responses for short computations or interactions.
+   This article explains how services work, including service definitions, service servers, service clients, and when to use services instead of actions.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
 .. toctree::
-   :maxdepth: 1
    :hidden:
 
    services/Working-with-services
 
-.. contents:: Table of Contents
+.. contents:: Contents
+   :depth: 2
    :local:
 
 In ROS 2, a service refers to a remote procedure call.
@@ -59,3 +75,10 @@ A service client is an entity that will request a remote service server to perfo
 Following from the example above, the service client is the entity that creates the initial message containing ``a`` and ``b``, and waits for the service server to compute the sum and return the result.
 
 Unlike the service server, there can be arbitrary numbers of service clients using the same service name.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

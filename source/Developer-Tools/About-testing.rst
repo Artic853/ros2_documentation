@@ -1,17 +1,20 @@
+.. meta::
+   :contentType: about
+   :experience: intermediate
+   :area: debugging, builds
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+:orphan:
+
 Testing
 =======
 
+.. short-description::
+   This article summarizes ROS testing tools and guidance available for developers.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
 Coming Soon
-
-.. toctree::
-   :maxdepth: 3
-
-   Testing/Testing/Testing-Main
-   Testing/Testing
-   Testing/Testing/CLI
-   Testing/Testing/Cpp
-   Testing/Testing/Python
-   Testing/Testing/Integration
-   Testing/Testing/BuildFarmTesting
-   Testing/Overriding-QoS-Policies-For-Recording-And-Playback
-

@@ -1,3 +1,10 @@
+.. meta::
+   :contentType: how-to
+   :experience: expert
+   :area: installation
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 .. redirect-from::
 
   Installation/Alternatives/Fedora-Development-Setup
@@ -5,19 +12,28 @@
   Installation/RHEL-Development-Setup
   Installation/Alternatives/RHEL-Development-Setup
 
-RHEL (source)
-=============
+Installing on RHEL (source) - how-to
+====================================
 
-.. contents:: Table of Contents
+.. short-description::
+   Building ROS from source on RHEL gives you direct access to the development workspace and package sources.
+   This article describes how to set up system dependencies, import the source repositories, and build ROS.
+   After you follow these steps, you will be able to source the workspace and run ROS examples.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
    :depth: 2
    :local:
-
 
 System requirements
 -------------------
 The current target Red Hat platforms for {DISTRO_TITLE_FULL} are:
 
-- Tier 2: RHEL 10 64-bit
+- Tier 1: RHEL 10 x64
+- Tier 3: Fedora
 
 As defined in `REP 2000 <https://reps.openrobotics.org/rep-2000/>`_.
 
@@ -50,7 +66,6 @@ Enable required repositories
   .. group-tab:: Fedora
 
     No additional setup required.
-
 
 Install development tools
 ^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -211,3 +226,10 @@ Uninstall
    .. code-block:: console
 
     $ rm -rf ~/ros2_{DISTRO}
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

@@ -1,5 +1,22 @@
+.. meta::
+   :contentType: how-to
+   :experience: beginner, intermediate, expert
+   :area: client-libraries, framework
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 Working with Client libraries
 =============================
+
+.. short-description::
+   Client libraries are the APIs that allow users to implement their ROS 2 code.
+   Using client libraries, users gain access to ROS 2 concepts such as nodes, topics, services, and so on.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+In this section:
 
 .. toctree::
    :maxdepth: 1
@@ -12,7 +29,6 @@ Working with Client libraries
    Working-with-Client-Libraries/Writing-A-Simple-Cpp-Service-And-Client
    Working-with-Client-Libraries/Writing-A-Simple-Py-Service-And-Client
    Working-with-Client-Libraries/Custom-ROS2-Interfaces
-   Working-with-Client-Libraries/Single-Package-Define-And-Use-Interface
    Working-with-Client-Libraries/Using-Parameters-In-A-Class-CPP
    Working-with-Client-Libraries/Using-Parameters-In-A-Class-Python
    Working-with-Client-Libraries/Getting-Started-With-Ros2doctor
@@ -24,5 +40,5 @@ Working with Client libraries
    Working-with-Client-Libraries/Recording-A-Bag-From-Your-Own-Node-Py
    Working-with-Client-Libraries/Reading-From-A-Bag-File-CPP
    Working-with-Client-Libraries/Reading-From-A-Bag-File-Python
-   Working-with-Client-Libraries/Creating-An-RMW-Implementation
    Working-with-Client-Libraries/Configure-ZeroCopy-loaned-messages
+

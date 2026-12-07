@@ -4,11 +4,27 @@
     Tutorials/Eclipse-Oxygen-with-ROS-2-and-rviz2
     Tutorials/Miscellaneous/Eclipse-Oxygen-with-ROS-2-and-rviz2
 
-Using Eclipse Oxygen with ``rviz2`` [community-contributed]
-===========================================================
+.. meta::
+   :contentType: tutorial
+   :experience: intermediate
+   :area: builds, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
-.. contents:: Table of Contents
-   :depth: 1
+Using Eclipse Oxygen with ``rviz2`` [community-contributed] - tutorial
+======================================================================
+
+.. short-description::
+   Eclipse Oxygen can be configured as a C++ development environment for ``rviz2`` and its dependencies.
+   This article explains how to import the required repositories, configure ``ament`` builds, and update the Eclipse indexer.
+   After you follow it, Eclipse can build, index, and debug the workspace.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
    :local:
 
 Setup
@@ -228,3 +244,10 @@ Then in eclipse go to "Run->Debug Configurations" and add the following and clic
 
 
 .. image:: images/eclipse-oxygen-35.png
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

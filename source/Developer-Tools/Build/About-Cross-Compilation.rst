@@ -2,11 +2,30 @@
 
    Concepts/About-Cross-Compilation
    Concepts/Intermediate/About-Cross-Compilation
+   Guides/Cross-compilation
+   Tutorials/Cross-compilation
+   How-To-Guides/Cross-compilation
+
+.. meta::
+   :contentType: about
+   :experience: intermediate
+   :area: builds, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
 
 Cross-compilation
 =================
 
-.. contents:: Table of Contents
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. short-description::
+   Cross-compilation helps developers build ROS software for target systems that differ from their development machine or require architecture-specific tuning.
+   This article explains why cross-compilation is used, how it works, and what alternatives are available for building software across platforms.
+
+.. contents:: Contents
+   :depth: 2
    :local:
 
 Overview
@@ -33,3 +52,10 @@ Alternatives
 ------------
 
 An alternative to cross-compilation is to `build multi-platform Docker images <https://github.com/docker/buildx#building-multi-platform-images>`__ using ``docker buildx``.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

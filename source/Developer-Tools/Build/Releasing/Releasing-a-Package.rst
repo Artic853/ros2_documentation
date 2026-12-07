@@ -6,8 +6,23 @@
     How-To-Guides/Releasing-a-ROS-2-package-with-bloom
     How-To-Guides/Releasing/Releasing-a-Package
 
+.. meta::
+   :contentType: about
+   :experience: intermediate
+   :area: builds, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
 Releasing a Package
 ===================
+
+.. short-description::
+   Releasing a package makes it available on the public ROS build farm, so that users can install it with their package manager.
+   This article explains what a release gives you and which release guide to follow.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
 
 .. toctree::
    :hidden:
@@ -33,3 +48,10 @@ This will:
 * :doc:`Subsequent Releases <Subsequent-Releases>` - if you are releasing a new version of a package that has already been released
 
 After successfully following the instructions, your package will be released into the ROS ecosystem on the next distro synchronization!
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

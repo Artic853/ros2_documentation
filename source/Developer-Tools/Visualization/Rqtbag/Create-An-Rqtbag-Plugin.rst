@@ -2,8 +2,28 @@
 
     Tutorials/Advanced/Create-An-Rqtbag-Plugin
 
-Create an rqt_bag Plugin
-========================
+.. meta::
+   :contentType: tutorial
+   :experience: expert
+   :area: visualization, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+Creating an rqt_bag Plugin - tutorial
+=====================================
+
+.. short-description::
+   ``rqt_bag`` plugins provide custom visualizations for recorded message data.
+   This article explains how to create a Python plugin with a message view panel and timeline renderer.
+   After you follow it, you can display selected messages and draw custom timeline markers for supported message types.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
+   :local:
 
 Let's say you have bag files and you want to be able to create a custom visualization of some data.
 ``rqt_bag`` gives you the ability to scroll through the recorded messages and visualize the raw message values.
@@ -384,3 +404,10 @@ If computing the message representation on timeline is more computationally dema
 like the
 `ImageTimelineViewer <https://github.com/ros-visualization/rqt_bag/blob/rolling/rqt_bag_plugins/src/rqt_bag_plugins/image_timeline_renderer.py>`__
 does, but figuring that out is left as an exercise to the reader.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::

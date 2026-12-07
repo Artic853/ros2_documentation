@@ -2,23 +2,52 @@
 
     How-To-Guides/ROS-2-IDEs
 
-IDEs and Debugging [community-contributed]
-==========================================
+.. meta::
+   :contentType: how-to
+   :experience: beginner, intermediate
+   :area: debugging, tools
+   :distribution: {DISTRO}
+   :product: {PRODUCT}
+
+Debugging with IDEs [community-contributed] - how-to
+====================================================
+
+.. short-description::
+   ROS development is usually command-line focused, but IDEs can help with editing, running, and debugging nodes.
+   This article describes how to configure Visual Studio Code and PyCharm for ROS workspaces.
+   After following these steps, you will be able to use IDE debugging tools while keeping your sourced environment and workspace paths available.
+
+.. showmeta::
+   :order: area, contentType, experience
+   :labels: area=Area, contentType=Content type, experience=Level
+
+.. contents:: Contents
+   :depth: 2
+   :local:
+
+Summary
+-------
+
+When debugging Python code, remember that colcon build copies files into build and install by default.
+Use ``--symlink-install`` or set breakpoints in the installed files.
+
+Start VSCode from a sourced terminal so it inherits ROS and workspace environment variables:
+
+* Source ROS and your workspace install setup file.
+
+* Open VSCode from that same terminal.
+
+* Restart VSCode after adding packages or making major workspace changes.
+
+For PyCharm, configure the correct interpreter and update paths before running or attaching to Python
+
+General
+-------
 
 ROS 2 is not made around a specific development environment and the main focus is on building / running from the command line.
 Nonetheless Integrated Development Environments (IDEs) can be used to develop, run and/or debug ROS 2 nodes.
 
 Below are listed some IDEs and instructions on how to use them with ROS 2.
-
-
-.. contents:: Contents
-    :depth: 2
-    :local:
-
-
-General
--------
-
 
 .. _InstalledPythonCode:
 
@@ -106,6 +135,8 @@ VSCode and any terminal created inside VSCode will correctly inherit from the pa
 Python
 ^^^^^^
 
+Make sure the `Python Debugger <https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy>`_ extension is installed and enabled in VSCode.
+
 In your workspace, verify the correct interpreter is used.
 Through sourcing the basic command ``python`` should be correct, but VSCode likes to resort to an absolute path for Python.
 In the bottom right corner click on "Selected Python Interpreter" to change it.
@@ -118,17 +149,17 @@ Now simply run a file or create a configuration in ``launch.json``.
 Debugging a node is easiest by creating a configuration like a ``python ...`` command, instead of ``ros2 run/launch ...``.
 An example of ``launch.json`` could be:
 
-.. code-block::
+.. code-block:: json
 
    {
        "version": "0.2.0",
        "configurations": [
            {
                "name": "Python: File",
-               "type": "python",
+               "type": "debugpy",
                "request": "launch",
                "program": "my_node.py"
-           },
+           }
        ]
    }
 
@@ -268,3 +299,10 @@ It should work like any Python project now, allowing easy additions of breakpoin
 .. note::
 
    On Windows it seems the capitalization of the ``PATH`` variable under "Environment Variables:" must be "path" (all lowercase) in order to work.
+
+Related content
+---------------
+
+Related articles:
+
+.. ros-related-articles::
